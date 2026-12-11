@@ -4,15 +4,39 @@
   <subtitle>One entry per project, renewed whenever it is pushed to. Source for all of them: https://github.com/bmmmm</subtitle>
   <link href="https://github.com/bmmmm"/>
   <id>urn:uuid:bf88393a-ff9d-4e7f-abd8-b1a238cdc96f</id>
-  <updated>2026-12-10T07:08:48Z</updated>
+  <updated>2026-12-11T09:09:59Z</updated>
   <author><name>Bartosz</name></author>
+  <entry>
+    <title>ClickHistory — keeps a history of the article links you actually opened.</title>
+    <link href="https://github.com/bmmmm/xExtension-ClickHistory"/>
+    <id>https://github.com/bmmmm/xExtension-ClickHistory#2026-12-11</id>
+    <updated>2026-12-11T09:09:59Z</updated>
+    <summary>keeps a history of the article links you actually opened.</summary>
+    <content type="text">Keeps a history of the article links you actually opened, as opposed to the ones you scrolled past. Turns &quot;I read something about this last month&quot; into a searchable list.</content>
+  </entry>
   <entry>
     <title>pegel-visual — live ASCII water levels for German rivers, with an optional aircraft overlay from your own ADS-B receiver.</title>
     <link href="https://github.com/bmmmm/pegel-visual"/>
-    <id>https://github.com/bmmmm/pegel-visual#2026-12-10</id>
-    <updated>2026-12-10T07:08:48Z</updated>
+    <id>https://github.com/bmmmm/pegel-visual#2026-12-11</id>
+    <updated>2026-12-11T08:42:42Z</updated>
     <summary>live ASCII water levels for German rivers, with an optional aircraft overlay from your own ADS-B receiver.</summary>
     <content type="text">Live ASCII water levels for German rivers, straight from PEGELONLINE, with an optional aircraft overlay fed by your own ADS-B receiver. A dashboard that fits in an 80×24 terminal and still tells you whether the river is rising.</content>
+  </entry>
+  <entry>
+    <title>ShareViaQRCode — a large QR code for the current article, so a phone can pick the link off the screen.</title>
+    <link href="https://github.com/bmmmm/xExtension-ShareViaQRCode"/>
+    <id>https://github.com/bmmmm/xExtension-ShareViaQRCode#2026-12-10</id>
+    <updated>2026-12-10T22:04:06Z</updated>
+    <summary>a large QR code for the current article, so a phone can pick the link off the screen.</summary>
+    <content type="text">Shows a large QR code for the current article, so a phone can pick the link straight off the screen — no sharing service in between.</content>
+  </entry>
+  <entry>
+    <title>NoteDrop — drop notes and links on one device, copy them on another with one click.</title>
+    <link href="https://github.com/bmmmm/xExtension-NoteDrop"/>
+    <id>https://github.com/bmmmm/xExtension-NoteDrop#2026-12-10</id>
+    <updated>2026-12-10T22:04:00Z</updated>
+    <summary>drop notes and links on one device, copy them on another with one click.</summary>
+    <content type="text">Drop notes and links from one device and copy them on another with one click — the gap between reading on the phone and acting on the laptop, closed without a chat message to yourself.</content>
   </entry>
   <entry>
     <title>ExitReaderView — a floating button to leave the reading view in one click.</title>
@@ -37,30 +61,6 @@
     <updated>2026-12-09T10:50:07Z</updated>
     <summary>floor-plan your gym, log sets against numbered machines. Offline-first, data never leaves the device.</summary>
     <content type="text">Floor-plan your gym, then log sets against numbered machines instead of guessing which bench you used. Offline-first, all data in the browser.</content>
-  </entry>
-  <entry>
-    <title>ShareViaQRCode — a large QR code for the current article, so a phone can pick the link off the screen.</title>
-    <link href="https://github.com/bmmmm/xExtension-ShareViaQRCode"/>
-    <id>https://github.com/bmmmm/xExtension-ShareViaQRCode#2026-12-08</id>
-    <updated>2026-12-08T22:02:04Z</updated>
-    <summary>a large QR code for the current article, so a phone can pick the link off the screen.</summary>
-    <content type="text">Shows a large QR code for the current article, so a phone can pick the link straight off the screen — no sharing service in between.</content>
-  </entry>
-  <entry>
-    <title>NoteDrop — drop notes and links on one device, copy them on another with one click.</title>
-    <link href="https://github.com/bmmmm/xExtension-NoteDrop"/>
-    <id>https://github.com/bmmmm/xExtension-NoteDrop#2026-12-08</id>
-    <updated>2026-12-08T22:01:54Z</updated>
-    <summary>drop notes and links on one device, copy them on another with one click.</summary>
-    <content type="text">Drop notes and links from one device and copy them on another with one click — the gap between reading on the phone and acting on the laptop, closed without a chat message to yourself.</content>
-  </entry>
-  <entry>
-    <title>ClickHistory — keeps a history of the article links you actually opened.</title>
-    <link href="https://github.com/bmmmm/xExtension-ClickHistory"/>
-    <id>https://github.com/bmmmm/xExtension-ClickHistory#2026-12-04</id>
-    <updated>2026-12-04T09:12:35Z</updated>
-    <summary>keeps a history of the article links you actually opened.</summary>
-    <content type="text">Keeps a history of the article links you actually opened, as opposed to the ones you scrolled past. Turns &quot;I read something about this last month&quot; into a searchable list.</content>
   </entry>
   <entry>
     <title>KeebLock — locks the keyboard while you clean it, with animations worth the thirty seconds.</title>
