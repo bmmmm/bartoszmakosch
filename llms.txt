@@ -12,8 +12,8 @@ them: https://github.com/bmmmm
 
 Instrumenting, measuring and fact-checking what models actually do.
 
-- [comparereleaseii](https://github.com/bmmmm/comparereleaseii): fact-check release notes against the diff that shipped — GitHub, Forgejo, GitLab or any git clone. Live: https://bmmmm.github.io/comparereleaseii/demo/ (TypeScript, last push 2026-12-14)
-- [claudii](https://github.com/bmmmm/claudii): statusline for Claude Code: session cost, context %, rate limits, model health. Pure bash + jq, zero daemons. Live: https://bmmmm.github.io/claudii/ (Shell, last push 2026-11-25)
+- [claudii](https://github.com/bmmmm/claudii): statusline for Claude Code: session cost, context %, rate limits, model health. Pure bash + jq, zero daemons. Live: https://bmmmm.github.io/claudii/ (Shell, last push 2026-12-16)
+- [comparereleaseii](https://github.com/bmmmm/comparereleaseii): fact-check release notes against the diff that shipped — GitHub, Forgejo, GitLab or any git clone. Live: https://bmmmm.github.io/comparereleaseii/demo/ (TypeScript, last push 2026-12-16)
 
 ## Backup, recovery & proof
 
@@ -25,9 +25,9 @@ Systems that assume the failure already happened and stay useful anyway.
 
 Static pages that keep your data in your own browser.
 
+- [kuvertii](https://github.com/bmmmm/kuvertii): read what an email header says about you — who it was really addressed to, where the unsubscribe link leads. Live: https://bmmmm.github.io/kuvertii/ (JavaScript, last push 2026-12-16)
+- [gymii](https://github.com/bmmmm/gymii): floor-plan your gym, log sets against numbered machines. Offline-first, data never leaves the device. Live: https://bmmmm.github.io/gymii/ (JavaScript, last push 2026-12-16)
 - [db-wallet](https://github.com/bmmmm/db-wallet): drink tracking wallet for the crowd at bitcircus101.de and Datenburg e.V. Bonn. Live: https://bmmmm.github.io/db-wallet/ (JavaScript, last push 2026-12-09)
-- [gymii](https://github.com/bmmmm/gymii): floor-plan your gym, log sets against numbered machines. Offline-first, data never leaves the device. Live: https://bmmmm.github.io/gymii/ (JavaScript, last push 2026-12-09)
-- [kuvertii](https://github.com/bmmmm/kuvertii): read what an email header says about you — who it was really addressed to, where the unsubscribe link leads. Live: https://bmmmm.github.io/kuvertii/ (JavaScript, last push 2026-12-01)
 - [shieldchipiii](https://github.com/bmmmm/shieldchipiii): stone-chip logbook for your windshield, so the insurance conversation has a record instead of a memory. Live: https://bmmmm.github.io/shieldchipiii/ (JavaScript, last push 2026-11-24)
 - [putzii](https://github.com/bmmmm/putzii): cleaning schedule shared by capability link, with QR check-in. No backend at all. Live: https://bmmmm.github.io/putzii/ (JavaScript, last push 2026-11-24)
 - [musiclinkii](https://github.com/bmmmm/musiclinkii): turn one music link into links for every streaming platform. Live: https://bmmmm.github.io/musiclinkii/ (JavaScript, last push 2026-11-24)
@@ -46,9 +46,9 @@ Things that live in a shell, or in the menu bar next to it.
 
 Four small extensions for the reader I actually use every day.
 
-- [ShareViaQRCode](https://github.com/bmmmm/xExtension-ShareViaQRCode): a large QR code for the current article, so a phone can pick the link off the screen. (JavaScript, last push 2026-12-15)
-- [NoteDrop](https://github.com/bmmmm/xExtension-NoteDrop): drop notes and links on one device, copy them on another with one click. (PHP, last push 2026-12-15)
-- [ClickHistory](https://github.com/bmmmm/xExtension-ClickHistory): keeps a history of the article links you actually opened. (PHP, last push 2026-12-11)
+- [ClickHistory](https://github.com/bmmmm/xExtension-ClickHistory): keeps a history of the article links you actually opened. (PHP, last push 2026-12-16)
+- [ShareViaQRCode](https://github.com/bmmmm/xExtension-ShareViaQRCode): a large QR code for the current article, so a phone can pick the link off the screen. (JavaScript, last push 2026-12-16)
+- [NoteDrop](https://github.com/bmmmm/xExtension-NoteDrop): drop notes and links on one device, copy them on another with one click. (PHP, last push 2026-12-16)
 - [ExitReaderView](https://github.com/bmmmm/xExtension-ExitReaderView): a floating button to leave the reading view in one click. (JavaScript, last push 2026-12-09)
 
 ## Contact
