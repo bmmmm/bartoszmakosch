@@ -4,13 +4,21 @@
   <subtitle>One entry per project, renewed whenever it is pushed to. Source for all of them: https://github.com/bmmmm</subtitle>
   <link href="https://github.com/bmmmm"/>
   <id>urn:uuid:bf88393a-ff9d-4e7f-abd8-b1a238cdc96f</id>
-  <updated>2026-12-29T00:12:17Z</updated>
+  <updated>2026-12-29T22:02:00Z</updated>
   <author><name>Bartosz</name></author>
+  <entry>
+    <title>ExitReaderView — a floating button to leave the reading view in one click.</title>
+    <link href="https://github.com/bmmmm/xExtension-ExitReaderView"/>
+    <id>https://github.com/bmmmm/xExtension-ExitReaderView#2026-12-29</id>
+    <updated>2026-12-29T22:02:00Z</updated>
+    <summary>a floating button to leave the reading view in one click.</summary>
+    <content type="text">Adds a floating button to leave the reading view in one click. Nine commits, and it fixes the thing that annoyed me daily.</content>
+  </entry>
   <entry>
     <title>pegel-visual — live ASCII water levels for German rivers, with an optional aircraft overlay from your own ADS-B receiver.</title>
     <link href="https://github.com/bmmmm/pegel-visual"/>
     <id>https://github.com/bmmmm/pegel-visual#2026-12-29</id>
-    <updated>2026-12-29T00:12:17Z</updated>
+    <updated>2026-12-29T21:50:34Z</updated>
     <summary>live ASCII water levels for German rivers, with an optional aircraft overlay from your own ADS-B receiver.</summary>
     <content type="text">Live ASCII water levels for German rivers, straight from PEGELONLINE, with an optional aircraft overlay fed by your own ADS-B receiver. A dashboard that fits in an 80×24 terminal and still tells you whether the river is rising.</content>
   </entry>
@@ -101,14 +109,6 @@
     <updated>2026-12-16T23:02:36Z</updated>
     <summary>read what an email header says about you — who it was really addressed to, where the unsubscribe link leads.</summary>
     <content type="text">Paste an email header and read what it says about you: who the message was really addressed to, how that address was hidden from the other recipients, and where the unsubscribe link actually leads. Runs entirely client-side — a tool about privacy that uploaded your mail headers would be a joke.</content>
-  </entry>
-  <entry>
-    <title>ExitReaderView — a floating button to leave the reading view in one click.</title>
-    <link href="https://github.com/bmmmm/xExtension-ExitReaderView"/>
-    <id>https://github.com/bmmmm/xExtension-ExitReaderView#2026-12-09</id>
-    <updated>2026-12-09T22:01:36Z</updated>
-    <summary>a floating button to leave the reading view in one click.</summary>
-    <content type="text">Adds a floating button to leave the reading view in one click. Nine commits, and it fixes the thing that annoyed me daily.</content>
   </entry>
   <entry>
     <title>git-times-live — a standalone live broadcast TV channel for your git activity.</title>
