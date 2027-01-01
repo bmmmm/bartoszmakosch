@@ -4,13 +4,29 @@
   <subtitle>One entry per project, renewed whenever it is pushed to. Source for all of them: https://github.com/bmmmm</subtitle>
   <link href="https://github.com/bmmmm"/>
   <id>urn:uuid:bf88393a-ff9d-4e7f-abd8-b1a238cdc96f</id>
-  <updated>2026-12-30T21:25:44Z</updated>
+  <updated>2027-01-01T03:48:48Z</updated>
   <author><name>Bartosz</name></author>
+  <entry>
+    <title>gymii — floor-plan your gym, log sets against numbered machines. Offline-first, data never leaves the device.</title>
+    <link href="https://github.com/bmmmm/gymii"/>
+    <id>https://github.com/bmmmm/gymii#2027-01-01</id>
+    <updated>2027-01-01T03:48:48Z</updated>
+    <summary>floor-plan your gym, log sets against numbered machines. Offline-first, data never leaves the device.</summary>
+    <content type="text">Floor-plan your gym, then log sets against numbered machines instead of guessing which bench you used. Offline-first, all data in the browser.</content>
+  </entry>
+  <entry>
+    <title>epcii — EPC QR code (GiroCode) generator — one static binary with its own QR encoder core.</title>
+    <link href="https://github.com/bmmmm/epcii"/>
+    <id>https://github.com/bmmmm/epcii#2027-01-01</id>
+    <updated>2027-01-01T00:10:58Z</updated>
+    <summary>EPC QR code (GiroCode) generator — one static binary with its own QR encoder core.</summary>
+    <content type="text">EPC QR code (GiroCode) generator — a single static binary with its own QR encoder core rather than a dependency tree, so a payment code can be generated on a machine you do not want to install anything on.</content>
+  </entry>
   <entry>
     <title>pegel-visual — live ASCII water levels for German rivers, with an optional aircraft overlay from your own ADS-B receiver.</title>
     <link href="https://github.com/bmmmm/pegel-visual"/>
-    <id>https://github.com/bmmmm/pegel-visual#2026-12-30</id>
-    <updated>2026-12-30T21:25:44Z</updated>
+    <id>https://github.com/bmmmm/pegel-visual#2026-12-31</id>
+    <updated>2026-12-31T21:24:27Z</updated>
     <summary>live ASCII water levels for German rivers, with an optional aircraft overlay from your own ADS-B receiver.</summary>
     <content type="text">Live ASCII water levels for German rivers, straight from PEGELONLINE, with an optional aircraft overlay fed by your own ADS-B receiver. A dashboard that fits in an 80×24 terminal and still tells you whether the river is rising.</content>
   </entry>
@@ -53,22 +69,6 @@
     <updated>2026-12-26T23:24:23Z</updated>
     <summary>drink tracking wallet for the crowd at bitcircus101.de and Datenburg e.V. Bonn.</summary>
     <content type="text">Drink tracking wallet for the crowd at bitcircus101.de and Datenburg e.V. Bonn.</content>
-  </entry>
-  <entry>
-    <title>epcii — EPC QR code (GiroCode) generator — one static binary with its own QR encoder core.</title>
-    <link href="https://github.com/bmmmm/epcii"/>
-    <id>https://github.com/bmmmm/epcii#2026-12-26</id>
-    <updated>2026-12-26T23:24:10Z</updated>
-    <summary>EPC QR code (GiroCode) generator — one static binary with its own QR encoder core.</summary>
-    <content type="text">EPC QR code (GiroCode) generator — a single static binary with its own QR encoder core rather than a dependency tree, so a payment code can be generated on a machine you do not want to install anything on.</content>
-  </entry>
-  <entry>
-    <title>gymii — floor-plan your gym, log sets against numbered machines. Offline-first, data never leaves the device.</title>
-    <link href="https://github.com/bmmmm/gymii"/>
-    <id>https://github.com/bmmmm/gymii#2026-12-26</id>
-    <updated>2026-12-26T23:23:58Z</updated>
-    <summary>floor-plan your gym, log sets against numbered machines. Offline-first, data never leaves the device.</summary>
-    <content type="text">Floor-plan your gym, then log sets against numbered machines instead of guessing which bench you used. Offline-first, all data in the browser.</content>
   </entry>
   <entry>
     <title>KeebLock — locks the keyboard while you clean it, with animations worth the thirty seconds.</title>
